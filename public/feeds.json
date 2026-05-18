@@ -1,0 +1,9 @@
+{
+  "feeds": [
+    { "url": "https://blog.keepke.com", "feedTitle": "吾柯" },
+    { "url": "https://loseu.cc", "feedTitle": "强仔博客" },
+    { "url": "https://blog.qydzz.cn", "feedTitle": "七栀" },
+    { "url": "https://www.rz.sb", "feedTitle": "若志随笔" },
+    { "url": "https://heitaosan.com", "feedTitle": "黑桃三" }
+  ]
+}

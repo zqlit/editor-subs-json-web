@@ -1,0 +1,12 @@
+{
+  "build": {
+    "command": "npm run build",
+    "output_directory": "dist"
+  },
+  "functions": {
+    "directory": "functions"
+  },
+  "routes": [
+    { "src": "/api/feeds", "dest": "/api/feeds" }
+  ]
+}
